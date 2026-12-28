@@ -26,3 +26,17 @@ Catalog of everything in `raw/`, with ingest status. Edit lines in place; never 
 ## 2026-12-28 — era gallery sample statement
 
 - [ ] `sample-statement-dashboard-eras-2026-12-28.md` — Locked sample product statement (Devon morning briefing) for era-gallery + Axis B control-model demos; two-axis framing • public • pending-ingest
+
+## 2026-12-28 — two-sample construct + blind scores
+
+- [ ] `sample-types-taxonomy-2026-12-28.md` — Frontend sample-type taxonomy (dashboard, product story, transactional, editorial, conversational); two-sample core rationale • public • pending-ingest
+- [ ] `sample-statement-product-story-2026-12-28.md` — Locked fictional product-story statement (Northlight Buds) for six-era renders • public • pending-ingest
+- [ ] `blind-scores-era-galleries-2026-12-28.md` — Blind scoring, 5 persona raters × 12 variants; directed won both, AI default last on dashboard; same-model/no-screenshot caveats • public • pending-ingest
+
+## 2026-12-28 — four-sample construct + control models + screenshot scores
+
+- [ ] `sample-statement-ai-chat-2026-12-28.md` — Devon decision conversationally; delegate/approve sample • public • pending-ingest
+- [ ] `sample-statement-mobile-app-2026-12-28.md` — Fictional Framely photo app; habit/identity sample • public • pending-ingest
+- [ ] `sample-types-taxonomy-four-sample-2026-12-28.md` — Four-sample core (decide/delegate/desire/habit), transactional+editorial as extensions • public • pending-ingest
+- [ ] `blind-scores-screenshots-2026-12-28.md` — Screenshot blind scores, 5 personas × 27 variants; directed 1st all four, AI default last all four, declarative control 1st; same-model caveat • public • pending-ingest
+- [ ] `control-models-readme-2026-12-28.md` — Axis B demos: controlled/declarative/open-ended + inspector, honest limits • public • pending-ingest
