@@ -40,3 +40,10 @@ Catalog of everything in `raw/`, with ingest status. Edit lines in place; never 
 - [ ] `sample-types-taxonomy-four-sample-2026-12-28.md` — Four-sample core (decide/delegate/desire/habit), transactional+editorial as extensions • public • pending-ingest
 - [ ] `blind-scores-screenshots-2026-12-28.md` — Screenshot blind scores, 5 personas × 27 variants; directed 1st all four, AI default last all four, declarative control 1st; same-model caveat • public • pending-ingest
 - [ ] `control-models-readme-2026-12-28.md` — Axis B demos: controlled/declarative/open-ended + inspector, honest limits • public • pending-ingest
+
+## 2026-12-28 — article v7 inputs: frameworks deep-dive, specialist iteration, site eras
+
+- [ ] `repo-frameworks-deep-dive-2026-12-28.md` — Mechanical framework cards: what crosses the wire, who renders, action back, parts list; nearest-neighbour contrasts, limitations, takeaway • public • pending-ingest
+- [ ] `specialist-iteration-readme-2026-12-28.md` — Checkpoint ladder (default → directed → Nova+Sam specialist → synthetic test), per-concept results and verdict • public • pending-ingest
+- [ ] `specialist-iteration-scores-2026-12-28.md` — Blind synthetic scores directed vs specialist (dashboard 18→19, chat 22→22, product 20→21, mobile 18→19, site 17→18); same-model caveats • public • pending-ingest
+- [ ] `sample-statement-site-eras-2026-12-28.md` — Locked homepage content for ten-era renders 1995→directed; identical-across-eras rules • public • pending-ingest
